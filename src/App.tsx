@@ -3,6 +3,7 @@ import Button from "./components/Button";
 import Counter, { AddedNotification } from "./components/Counter";
 import ProductCard from "./components/ProductCard";
 import { useState } from "react";
+import { ProductApp } from "./components/ProductApp";
 
 function App() {
   const productName: string = "Cendol";
@@ -38,6 +39,7 @@ function App() {
         </div>
         {isBuy && <AddedNotification text={`You added ${count} products to cart`}/>}
       </div>
+      <ProductApp />
     </>
   );
 }
